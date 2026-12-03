@@ -35,6 +35,11 @@ Bei späteren Änderungen am Text gilt dasselbe: erst den neuen Wortlaut zeigen,
 - Klang „A“: trocken, kein Hall; Musik nur ganz leise im Hintergrund.
 - Keine Gesundheits-/Wirkversprechen, keine gefälschten Vorher/Nachher, keine erfundenen Preise – Preise nur aus den Screenshots.
 
+## Preisangaben (Regel vom Chef)
+- Standard: **nicht den genauen Preis nennen**, sondern „**unter X €**“ (nächste runde Zahl darüber, z. B. 22,79 € → „unter 25 €“, 39,96 € → „unter 40 €“). So klicken mehr Leute aufs Produkt.
+- Den **genauen Preis nur**, wenn er besonders attraktiv ist (z. B. großer Rabatt, Coupon-Knaller).
+- Muss immer **wahr** sein: „unter X“ nur, wenn der echte Preis darunter liegt. Gilt der Preis nur mit Coupon, dann „**mit Coupon unter X €**“.
+
 ## 4. Vor dem Abschicken prüfen
 
 - Fertigen Ton per Spracherkennung prüfen, Lautstärke ca. −14 LUFS.
