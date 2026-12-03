@@ -40,3 +40,6 @@ Bei späteren Änderungen am Text gilt dasselbe: erst den neuen Wortlaut zeigen,
 - Fertigen Ton per Spracherkennung prüfen, Lautstärke ca. −14 LUFS.
 - Vorschau-Frames ansehen (Überlappungen, abgeschnittene Texte).
 - Danach Video + Bio (Kopierfeld mit Hashtags) liefern.
+
+## Laufende Projekte
+Gespeicherte Projekte liegen in `projects/`. Wenn der Chef z. B. „Mach weiter mit Rasiervideo Gillette“ sagt, zuerst `projects/rasiervideo-gillette.md` lesen und dort weitermachen.
