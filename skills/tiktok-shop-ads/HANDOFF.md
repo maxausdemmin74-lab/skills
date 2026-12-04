@@ -50,8 +50,8 @@ Neue Sitzung? Zuerst `SKILL.md` lesen, dann diese Datei. Antworten immer auf Deu
 1. **GilletteLabs Body (i5 Trimmer + Rasierer)**: `toolkit/projects/gillettelabs_body/`
    - Sketch „Haar-Pulli“: Mila: „Tom, zieh doch mal den Pulli aus…“ → Tom: „Hä?! Ich hab doch gar keinen PULLI an!“ → Max wirft den Trimmer („Hier, FANG!“), Tom springt hoch und fängt ihn → Vorteile + Handy-Clip → Tom rasiert sich, das Tattoo „MILA ❤“ kommt zum Vorschein → Preis „mit Coupon unter 55 €“.
    - **Offen:**
-     - Der Chef will „Hier, FANG!“ mit mehr Action. Es gibt neue Aufnahmen `voices/X1h_0.mp3` und `X1h_1.mp3`, die er noch nicht gehört hat.
-     - Danach X1 in `body_res.json` tauschen, assemble, rendern.
+     - **X1 ist entschieden:** `voices/X1_final_HierFang.mp3` („Hier, fang!“, kleingeschrieben mit eleven_multilingual_v2. Großgeschriebenes „FANG“ wird englisch „Fäng“ ausgesprochen.)
+     - Wir warten auf den Higgsfield-Clip, erst dann assemble und rendern.
      - Den Higgsfield-Clip in das Handy einbauen (`phone_ph` → `CLIPF`, wie bei kuss_v/mer2_v).
    - Hinweis: Die Pfade in den Skripten zeigen auf den alten Scratchpad-Ordner. Vor dem Rendern anpassen bzw. die Dateien in einen Arbeitsordner kopieren.
 2. **Rocka Protein (Choco Lovers Bundle)**: Skript „Kreide vs. Milchshake“ wurde vorgeschlagen. Noch keine Freigabe, noch keine Stimmen.
