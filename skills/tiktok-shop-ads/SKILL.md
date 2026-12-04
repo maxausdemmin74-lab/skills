@@ -5,6 +5,8 @@ description: Workflow for producing German TikTok-Shop affiliate ad videos (anim
 
 # TikTok-Shop-Werbevideos – fester Ablauf
 
+**Neue Sitzung: zuerst `HANDOFF.md` lesen (Stand, Stimmen, Regeln, offene Projekte, Toolkit).**
+
 Antworte auf Deutsch und sprich den Nutzer mit „Chef“ an.
 
 ## 1. Immer zuerst das Skript – NICHTS generieren oder rendern vorher
